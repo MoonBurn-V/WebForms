@@ -1,0 +1,198 @@
+.order-form-container {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.order-form-wrapper {
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 8px;
+  padding: 40px 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Стили для FloatingLabel */
+.form-floating .form-control,
+.form-floating .form-select {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-floating .form-control:focus,
+.form-floating .form-select:focus {
+  outline: none;
+  border-color: #03A9F4;
+  box-shadow: 0 0 0 2px rgba(3, 169, 244, 0.1);
+}
+
+.form-floating > label {
+  color: #999;
+  font-size: 14px;
+}
+
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label,
+.form-floating > .form-select:focus ~ label,
+.form-floating > .form-select:not(:invalid) ~ label {
+  color: #03A9F4;
+}
+
+/* Tariff Group */
+.tariff-group {
+  margin-bottom: 0.5rem;
+}
+
+.tariff-label {
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+  margin-bottom: 0.75rem;
+  display: block;
+  text-align: left;
+}
+
+/* Tariff Options */
+.tariff-options {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 0;
+}
+
+.tariff-radio {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tariff-radio input[type="radio"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: #03A9F4;
+}
+
+.tariff-radio label {
+  margin-bottom: 0 !important;
+  cursor: pointer;
+  font-weight: 400 !important;
+  color: #333;
+  font-size: 0.95rem !important;
+}
+
+/* Total Cost Section */
+.total-cost {
+  background-color: #f8f9fa;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #03A9F4;
+}
+
+.total-cost h4 {
+  margin: 0;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.cost-value {
+  color: #03A9F4;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #03A9F4;
+  color: #000000;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: box-shadow 0.3s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.submit-btn:hover {
+  box-shadow: 0 5px 10px rgba(18, 19, 19, 0.863);
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+  .order-form-wrapper {
+    padding: 1.5rem;
+  }
+
+  .tariff-options {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .tariff-radio {
+    gap: 0.75rem;
+  }
+}
+
+.add-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+.add-order-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+  .order-form-wrapper {
+    padding: 1.5rem;
+  }
+
+  .logout-btn {
+    position: static;
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .form-title {
+    padding-top: 0;
+  }
+
+  .tariff-options {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .tariff-radio {
+    gap: 0.75rem;
+  }
+}
